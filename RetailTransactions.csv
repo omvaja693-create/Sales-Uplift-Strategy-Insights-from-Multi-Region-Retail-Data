@@ -1,0 +1,124 @@
+TransactionID,Date,ProductName,Category,Region,SalesChannel,Quantity,UnitPrice,TotalAmount,PaymentMode,CustomerID
+101,2026-05-01,Wireless Mouse,Electronics,North,Online,2,25.00,50.00,UPI,5001
+102,2026-05-01,Smartphone Case,Electronics,South,Offline,1,15.00,15.00,Cash,5002
+103,2026-05-02,Leather Wallet,Fashion,East,Online,1,45.00,45.00,Credit Card,5003
+104,2026-05-02,Yoga Mat,Fitness,West,Offline,3,30.00,90.00,Net Banking,5004
+105,2026-05-03,Coffee Mug,Home Decor,North,Online,4,10.00,40.00,UPI,5005
+106,2026-05-03,Bluetooth Speaker,Electronics,South,Online,1,60.00,60.00,Credit Card,5006
+107,2026-05-04,Running Shoes,Fashion,East,Offline,1,85.00,85.00,Cash,5007
+108,2026-05-04,Dumbbell Set,Fitness,West,Online,2,50.00,100.00,UPI,5008
+109,2026-05-05,Wall Clock,Home Decor,North,Offline,1,20.00,20.00,Net Banking,5009
+110,2026-05-05,USB-C Cable,Electronics,South,Online,5,12.00,60.00,UPI,5010
+111,2026-05-06,Denim Jacket,Fashion,East,Online,1,75.00,75.00,Credit Card,5011
+112,2026-05-06,Resistance Bands,Fitness,West,Offline,2,18.00,36.00,Cash,5012
+113,2026-05-07,Table Lamp,Home Decor,North,Online,1,35.00,35.00,Net Banking,5013
+114,2026-05-07,Keyboard,Electronics,South,Offline,1,40.00,40.00,UPI,5014
+115,2026-05-08,Sunglasses,Fashion,East,Online,1,55.00,55.00,Credit Card,5015
+116,2026-05-08,Water Bottle,Fitness,West,Online,3,15.00,45.00,UPI,5016
+117,2026-05-09,Scented Candle,Home Decor,North,Offline,2,12.00,24.00,Cash,5017
+118,2026-05-09,Power Bank,Electronics,South,Online,1,30.00,30.00,Net Banking,5018
+119,2026-05-10,Backpack,Fashion,East,Offline,1,65.00,65.00,UPI,5019
+120,2026-05-10,Jump Rope,Fitness,West,Online,1,10.00,10.00,Credit Card,5020
+121,2026-05-11,Picture Frame,Home Decor,North,Online,4,8.00,32.00,UPI,5021
+122,2026-05-11,HDMI Cable,Electronics,South,Offline,2,15.00,30.00,Cash,5022
+123,2026-05-12,Cotton Scarf,Fashion,East,Online,2,22.00,44.00,Net Banking,5023
+124,2026-05-12,Protein Shaker,Fitness,West,Offline,1,12.00,12.00,UPI,5024
+125,2026-05-13,Floor Rug,Home Decor,North,Online,1,120.00,120.00,Credit Card,5025
+126,2026-05-13,Laptop Stand,Electronics,South,Online,1,45.00,45.00,UPI,5026
+127,2026-05-14,Baseball Cap,Fashion,East,Offline,1,20.00,20.00,Cash,5027
+128,2026-05-14,Foam Roller,Fitness,West,Online,1,25.00,25.00,Net Banking,5028
+129,2026-05-15,Throw Pillow,Home Decor,North,Offline,3,15.00,45.00,UPI,5029
+130,2026-05-15,Webcam,Electronics,South,Online,1,70.00,70.00,Credit Card,5030
+131,2026-05-16,Hoodie,Fashion,East,Online,1,50.00,50.00,UPI,5031
+132,2026-05-16,Gym Bag,Fitness,West,Offline,1,35.00,35.00,Cash,5032
+133,2026-05-17,Desk Organizer,Home Decor,North,Online,2,18.00,36.00,Net Banking,5033
+134,2026-05-17,Monitor Mount,Electronics,South,Offline,1,55.00,55.00,UPI,5034
+135,2026-05-18,Belt,Fashion,East,Online,1,30.00,30.00,Credit Card,5035
+136,2026-05-18,Kettlebell,Fitness,West,Online,1,45.00,45.00,UPI,5036
+137,2026-05-19,Succulent Pot,Home Decor,North,Offline,5,6.00,30.00,Cash,5037
+138,2026-05-19,SD Card,Electronics,South,Online,2,20.00,40.00,Net Banking,5038
+139,2026-05-20,Ankle Socks,Fashion,East,Offline,3,12.00,36.00,UPI,5039
+140,2026-05-20,Exercise Ball,Fitness,West,Online,1,22.00,22.00,Credit Card,5040
+141,2026-05-21,Curtains,Home Decor,North,Online,2,40.00,80.00,UPI,5041
+142,2026-05-21,Earphones,Electronics,South,Offline,1,25.00,25.00,Cash,5042
+143,2026-05-22,Wrist Watch,Fashion,East,Online,1,150.00,150.00,Net Banking,5043
+144,2026-05-22,Hand Grip,Fitness,West,Offline,2,8.00,16.00,UPI,5044
+145,2026-05-23,Wall Art,Home Decor,North,Online,1,65.00,65.00,Credit Card,5045
+146,2026-05-23,Flash Drive,Electronics,South,Online,4,10.00,40.00,UPI,5046
+147,2026-05-24,Beanie,Fashion,East,Offline,1,18.00,18.00,Cash,5047
+148,2026-05-24,Ab Roller,Fitness,West,Online,1,20.00,20.00,Net Banking,5048
+149,2026-05-25,Flower Vase,Home Decor,North,Offline,1,28.00,28.00,UPI,5049
+150,2026-05-25,Router,Electronics,South,Online,1,80.00,80.00,Credit Card,5050
+151,2026-05-26,T-shirt,Fashion,East,Online,2,20.00,40.00,UPI,5051
+152,2026-05-26,Yoga Block,Fitness,West,Offline,2,12.00,24.00,Cash,5052
+153,2026-05-27,Bookshelf,Home Decor,North,Online,1,150.00,150.00,Net Banking,5053
+154,2026-05-27,External HDD,Electronics,South,Offline,1,95.00,95.00,UPI,5054
+155,2026-05-28,Swimwear,Fashion,East,Online,1,40.00,40.00,Credit Card,5055
+156,2026-05-28,Treadmill Oil,Fitness,West,Online,1,15.00,15.00,UPI,5056
+157,2026-05-29,Coasters Set,Home Decor,North,Offline,1,10.00,10.00,Cash,5057
+158,2026-05-29,Mouse Pad,Electronics,South,Online,3,12.00,36.00,Net Banking,5058
+159,2026-05-30,Raincoat,Fashion,East,Offline,1,45.00,45.00,UPI,5059
+160,2026-05-30,Stepping Machine,Fitness,West,Online,1,130.00,130.00,Credit Card,5060
+161,2026-05-31,Bean Bag,Home Decor,North,Online,1,55.00,55.00,UPI,5061
+162,2026-05-31,VGA Cable,Electronics,South,Offline,1,8.00,8.00,Cash,5062
+163,2026-06-01,Polo Shirt,Fashion,East,Online,2,35.00,70.00,Net Banking,5063
+164,2026-06-01,Hand Sanitizer,Fitness,West,Offline,5,5.00,25.00,UPI,5064
+165,2026-06-02,Cushion Cover,Home Decor,North,Online,4,12.00,48.00,Credit Card,5065
+166,2026-06-02,Mini Fridge,Electronics,South,Online,1,180.00,180.00,UPI,5066
+167,2026-06-03,Cargo Pants,Fashion,East,Offline,1,45.00,45.00,Cash,5067
+168,2026-06-03,Bike Helmet,Fitness,West,Online,1,50.00,50.00,Net Banking,5068
+169,2026-06-04,Dinner Set,Home Decor,North,Offline,1,90.00,90.00,UPI,5069
+170,2026-06-04,Smartwatch,Electronics,South,Online,1,200.00,200.00,Credit Card,5070
+171,2026-06-05,Formal Shoes,Fashion,East,Online,1,110.00,110.00,UPI,5071
+172,2026-06-05,Pull-up Bar,Fitness,West,Offline,1,40.00,40.00,Cash,5072
+173,2026-06-06,Key Holder,Home Decor,North,Online,1,15.00,15.00,Net Banking,5073
+174,2026-06-06,Gaming Pad,Electronics,South,Offline,1,35.00,35.00,UPI,5074
+175,2026-06-07,Silk Tie,Fashion,East,Online,1,25.00,25.00,Credit Card,5075
+176,2026-06-07,Dumbbell Rack,Fitness,West,Online,1,250.00,250.00,UPI,5076
+177,2026-06-08,Doormat,Home Decor,North,Offline,3,10.00,30.00,Cash,5077
+178,2026-06-08,Graphic Card,Electronics,South,Online,1,450.00,450.00,Net Banking,5078
+179,2026-06-09,Dress,Fashion,East,Offline,1,60.00,60.00,UPI,5079
+180,2026-06-09,Resistance Tube,Fitness,West,Online,2,15.00,30.00,Credit Card,5080
+181,2026-06-10,Wall Mirror,Home Decor,North,Online,1,75.00,75.00,UPI,5081
+182,2026-06-10,CPU Cooler,Electronics,South,Offline,1,40.00,40.00,Cash,5082
+183,2026-06-11,Jeans,Fashion,East,Online,1,55.00,55.00,Net Banking,5083
+184,2026-06-11,Punching Bag,Fitness,West,Offline,1,100.00,100.00,UPI,5084
+185,2026-06-12,Table Runner,Home Decor,North,Online,2,18.00,36.00,Credit Card,5085
+186,2026-06-12,Ethernet Switch,Electronics,South,Online,1,25.00,25.00,UPI,5086
+187,2026-06-13,Shorts,Fashion,East,Offline,2,20.00,40.00,Cash,5087
+188,2026-06-13,Weight Bench,Fitness,West,Online,1,150.00,150.00,Net Banking,5088
+189,2026-06-14,Alarm Clock,Home Decor,North,Offline,1,15.00,15.00,UPI,5089
+190,2026-06-14,Microphone,Electronics,South,Online,1,90.00,90.00,Credit Card,5090
+191,2026-06-15,Cardigan,Fashion,East,Online,1,45.00,45.00,UPI,5091
+192,2026-06-15,Jump Rope,Fitness,West,Offline,3,10.00,30.00,Cash,5092
+193,2026-06-16,Pantry Bin,Home Decor,North,Online,4,12.00,48.00,Net Banking,5093
+194,2026-06-16,Soundbar,Electronics,South,Offline,1,120.00,120.00,UPI,5094
+195,2026-06-17,Skirt,Fashion,East,Online,1,35.00,35.00,Credit Card,5095
+196,2026-06-17,Treadmill Mat,Fitness,West,Online,1,40.00,40.00,UPI,5096
+197,2026-06-18,Incense Holder,Home Decor,North,Offline,5,5.00,25.00,Cash,5097
+198,2026-06-18,Wifi Extender,Electronics,South,Online,1,35.00,35.00,Net Banking,5098
+199,2026-06-19,Suit Jacket,Fashion,East,Offline,1,130.00,130.00,UPI,5099
+200,2026-06-19,Elliptical Machine,Fitness,West,Online,1,500.00,500.00,Credit Card,5100
+301,2026-06-20,Wireless Mouse,Electronics,North,Online,1,25.00,25.00,UPI,5555
+302,2026-06-21,Smartphone Case,Electronics,North,Online,1,15.00,15.00,UPI,5555
+303,2026-06-22,USB-C Cable,Electronics,North,Online,1,12.00,12.00,UPI,5555
+304,2026-06-23,Keyboard,Electronics,North,Online,1,40.00,40.00,UPI,5555
+305,2026-06-24,HDMI Cable,Electronics,North,Online,1,15.00,15.00,UPI,5555
+306,2026-06-25,Laptop Stand,Electronics,North,Online,1,45.00,45.00,UPI,5555
+307,2026-06-26,Webcam,Electronics,North,Online,1,70.00,70.00,UPI,5555
+308,2026-06-27,Monitor Mount,Electronics,North,Online,1,55.00,55.00,UPI,5555
+309,2026-06-28,SD Card,Electronics,North,Online,1,20.00,20.00,UPI,5555
+310,2026-06-29,Earphones,Electronics,North,Online,1,25.00,25.00,UPI,5555
+311,2026-06-30,Flash Drive,Electronics,North,Online,1,10.00,10.00,UPI,5555
+312,2026-06-20,Yoga Mat,Fitness,South,Offline,1,30.00,30.00,Cash,7777
+313,2026-06-21,Dumbbell Set,Fitness,South,Offline,1,50.00,50.00,Cash,7777
+314,2026-06-22,Resistance Bands,Fitness,South,Offline,1,18.00,18.00,Cash,7777
+315,2026-06-23,Water Bottle,Fitness,South,Offline,1,15.00,15.00,Cash,7777
+316,2026-06-24,Jump Rope,Fitness,South,Offline,1,10.00,10.00,Cash,7777
+317,2026-06-25,Protein Shaker,Fitness,South,Offline,1,12.00,12.00,Cash,7777
+318,2026-06-26,Foam Roller,Fitness,South,Offline,1,25.00,25.00,Cash,7777
+319,2026-06-27,Gym Bag,Fitness,South,Offline,1,35.00,35.00,Cash,7777
+320,2026-06-28,Kettlebell,Fitness,South,Offline,1,45.00,45.00,Cash,7777
+321,2026-06-29,Exercise Ball,Fitness,South,Offline,1,22.00,22.00,Cash,7777
+322,2026-06-30,Hand Grip,Fitness,South,Offline,1,8.00,8.00,Cash,7777
+323,2026-07-01,Ab Roller,Fitness,South,Offline,1,20.00,20.00,Cash,7777
